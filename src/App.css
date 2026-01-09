@@ -1,0 +1,70 @@
+/* 🌑 Overall layout */
+.app-container {
+  background-color: #111;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* 🧭 Navbar stays at top */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* 🎵 Main body (Songs + Playlist) */
+.app-body {
+  display: flex;
+  overflow: visible;  /* ✅ ensures inner sticky bars are visible */
+  align-items: flex-start;
+}
+
+
+/* 🎧 Scrollable songs/podcasts area */
+.main-content {
+  flex: 1;
+  padding: 1rem 2rem;
+  overflow-y: auto; /* ✅ keep scrolling */
+  min-height: 100vh;
+}
+
+
+
+.with-panel {
+  margin-right: 270px; /* playlist width */
+  transition: margin 0.3s ease;
+}
+
+/* 🎶 Playlist sidebar */
+.playlist-side {
+  width: 270px;
+  background: #181818;
+  border-left: 1px solid #333;
+  height: calc(100vh - 70px); /* below navbar, above player */
+  overflow-y: auto;
+  position: fixed;
+  right: 0;
+  top: 70px;
+  bottom: 70px;
+}
+
+/* 🎚 Player bar fixed at bottom */
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+/* 💻 Mobile adjustments */
+@media (max-width: 900px) {
+  .playlist-side {
+    display: none;
+  }
+  .with-panel {
+    margin-right: 0;
+  }
+}

@@ -1,0 +1,55 @@
+.songs-section {
+  padding: 1.5rem 0;
+  color: #fff;
+  width: 100%;
+}
+
+.songs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; /* ✅ ensures it won’t hide on resize */
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  position: sticky;
+  top: 70px; /* below navbar */
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  padding: 1rem;
+  border-radius: 10px;
+  z-index: 20;
+}
+
+.songs-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  max-width: 300px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 0.95rem;
+}
+
+.search-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #a855f7;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.songs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: flex-start;
+}

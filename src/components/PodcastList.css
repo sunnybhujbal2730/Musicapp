@@ -1,0 +1,2 @@
+.podcast-section { width:100%; padding: 18px 20px; }
+.podcast-list { display:flex; flex-direction:column; gap:12px; padding: 0 20px; }

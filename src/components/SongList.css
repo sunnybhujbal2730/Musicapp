@@ -1,0 +1,5 @@
+.song-section { width:100%; padding:28px 0 36px 0; background: transparent; }
+.section-header { padding-left:20px; margin-bottom:8px; }
+.song-scroll-container { overflow-x:auto; overflow-y:hidden; scroll-behavior:smooth; padding-bottom:12px; }
+.song-scroll-container::-webkit-scrollbar { height:8px; }
+.song-row { display:flex; gap:18px; padding: 0 20px; box-sizing:border-box; width: max-content; }

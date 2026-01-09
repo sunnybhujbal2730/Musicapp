@@ -1,0 +1,36 @@
+.songs-section {
+  position: relative;
+  overflow: visible; /* ✅ ensures input not clipped */
+  padding: 1rem 0;
+  z-index: 5;
+}
+
+.songs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  position: sticky;
+  top: 80px; /* sits below navbar */
+  background: rgba(20, 20, 20, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  z-index: 10; /* ✅ stays above content */
+}
+
+.search-input {
+  width: 280px;
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #a855f7;
+  background: rgba(255, 255, 255, 0.25);
+}

@@ -1,0 +1,26 @@
+/* Global reset + theme variables */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; overflow-x: hidden; background: #000; }
+:root{
+  --bg: #000;
+  --panel: #121212;
+  --muted: #9aa0a6;
+  --accent: #1db954;
+  --text: #fff;
+}
+[data-theme="light"]{
+  --bg: #f5f6f8;
+  --panel: #fff;
+  --muted: #666;
+  --accent: #0b8457;
+  --text: #111;
+}
+body {
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#050505 0%, #000 100%);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }

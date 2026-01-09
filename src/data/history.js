@@ -1,0 +1,58 @@
+const historyData = [
+  {
+    id: 1,
+    title: "The Rise of Rome",
+    narrator: "Marcus Aurelius",
+    cover: "/images/history1.jpg",
+    src: "/audio/history1.mp3",
+    duration: 240,
+    desc: "Journey through the glory and fall of the Roman Empire.",
+  },
+  {
+    id: 2,
+    title: "Ancient Egypt",
+    narrator: "Cleopatra Voice",
+    cover: "/images/history2.jpg",
+    src: "/audio/history2.mp3",
+    duration: 210,
+    desc: "Unveiling the secrets of the pyramids and pharaohs.",
+  },
+  {
+    id: 3,
+    title: "The World Wars",
+    narrator: "Historical Chronicles",
+    cover: "/images/history3.jpg",
+    src: "/audio/history3.mp3",
+    duration: 300,
+    desc: "The two great wars that shaped the modern world.",
+  },
+  {
+    id: 4,
+    title: "The French Revolution",
+    narrator: "Jean Dupont",
+    cover: "/images/history4.jpg",
+    src: "/audio/history4.mp3",
+    duration: 260,
+    desc: "How liberty, equality, and fraternity changed France forever.",
+  },
+  {
+    id: 5,
+    title: "Industrial Revolution",
+    narrator: "Henry Ford",
+    cover: "/images/history5.jpg",
+    src: "/audio/history5.mp3",
+    duration: 220,
+    desc: "The transformation from handcraft to machine industry.",
+  },
+  {
+    id: 6,
+    title: "The Indian Independence",
+    narrator: "Gandhi Voices",
+    cover: "/images/history6.jpg",
+    src: "/audio/history6.mp3",
+    duration: 250,
+    desc: "The story of courage and unity that freed India from British rule.",
+  },
+];
+
+export default historyData;

@@ -1,0 +1,58 @@
+const storiesData = [
+  {
+    id: 1,
+    title: "The Clever Fox",
+    narrator: "Grandma Tales",
+    cover: "/images/story1.jpg",
+    src: "/audio/story1.mp3",
+    duration: 180,
+    desc: "A fun tale of wit and cleverness where the fox outsmarts the lion.",
+  },
+  {
+    id: 2,
+    title: "The Brave Little Tailor",
+    narrator: "Classic Tales",
+    cover: "/images/story2.jpg",
+    src: "/audio/story2.mp3",
+    duration: 200,
+    desc: "A courageous tailor defeats giants using his smartness and bravery.",
+  },
+  {
+    id: 3,
+    title: "The Golden Goose",
+    narrator: "Fairy Dreams",
+    cover: "/images/story3.jpg",
+    src: "/audio/story3.mp3",
+    duration: 230,
+    desc: "A kind boy wins a golden goose that brings laughter and fortune.",
+  },
+  {
+    id: 4,
+    title: "Cinderella",
+    narrator: "Dreamland Narratives",
+    cover: "/images/story4.jpg",
+    src: "/audio/story4.mp3",
+    duration: 260,
+    desc: "The story of a kind girl who finds happiness with a magical twist.",
+  },
+  {
+    id: 5,
+    title: "The Tortoise and the Hare",
+    narrator: "Moral Tales",
+    cover: "/images/story5.jpg",
+    src: "/audio/story5.mp3",
+    duration: 150,
+    desc: "A slow tortoise teaches a proud hare that persistence wins the race.",
+  },
+  {
+    id: 6,
+    title: "Ali Baba and the Forty Thieves",
+    narrator: "Arabian Nights",
+    cover: "/images/story6.jpg",
+    src: "/audio/story6.mp3",
+    duration: 270,
+    desc: "A thrilling adventure of a poor man discovering hidden treasure.",
+  },
+];
+
+export default storiesData;
